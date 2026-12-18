@@ -22,5 +22,8 @@ jobs:
       - uses: kdsanjaya22-stack/gh-space-shooter@main
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: 'kdsanjaya22-stack'
           output-path: 'space-shooter.gif'
           strategy: 'random'
+          fps: '40'
+
