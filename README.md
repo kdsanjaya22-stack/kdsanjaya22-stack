@@ -1,7 +1,5 @@
 ## Hi there, I'm Sanjaya👋
 
-
-
 ###
 
 <div data-importer="techs" align="left">
@@ -15,5 +13,5 @@
 ###
 
 <img src="video/FemaleElfFlowersInHerHairGIF1-ezgif.com-resize (1).gif" width="100%" >
-
-<img src="./space-shooter.gif" width="100%" alt="Space Shooter Contributions">
+<!-- 
+<img src="./space-shooter.gif" width="100%" alt="Space Shooter Contributions"> -->
