@@ -1,7 +1,6 @@
 ## Hi there, I'm Sanjaya👋
 
-![frieren](video/Female%20Elf%20Flowers%20In%20Her%20Hair%20GIF%20(1).gif)
-<!--
+<img src="video/Female Elf Flowers In Her Hair GIF (1).gif" width="800" height="450">
 
 **kdsanjaya22-stack/kdsanjaya22-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
