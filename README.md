@@ -1,8 +1,8 @@
 ## Hi there, I'm Sanjaya👋
 
-<img src="video/Female Elf Flowers In Her Hair GIF (1).gif" width="800" height="450">
-
-**kdsanjaya22-stack/kdsanjaya22-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="video/Female Elf Flowers In Her Hair GIF (1).gif" width="100%" >
+<!-- 
+**kdsanjaya22-stack/kdsanjaya22-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.d
 
 Here are some ideas to get you started:
 
@@ -14,4 +14,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+ -->
