@@ -1,4 +1,4 @@
 ## Hi there, I'm Sanjaya👋
 
-<img src="video/Campfire Fern GIF.gif" width="100%" >
+<img src="video/frieren.gif" width="100%" >
  
